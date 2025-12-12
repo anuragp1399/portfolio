@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    /* Switching to light background by default, dark mode optional but user wants light based on screenshots */
+    @apply bg-white text-gray-900 font-sans antialiased overflow-x-hidden;
+  }
+}
