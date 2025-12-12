@@ -28,7 +28,7 @@ const AboutMe = () => {
                                 I design and develop websites that are both <span className="underline decoration-gray-300 decoration-4 underline-offset-4">elegant</span>, <span className="underline decoration-gray-300 decoration-4 underline-offset-4">intuitive</span>, and <span className="underline decoration-gray-300 decoration-4 underline-offset-4">accessible</span>.
                             </h3>
                             <p className="text-lg text-gray-700 leading-relaxed font-normal max-w-xl">
-                                Driven by a deep passion for graphic design and web development, I specialize in harmonizing the logic of code with the aesthetics of design. This ensures effective intervention on all aspects of the project, without intermediaries.
+                                I’m a frontend developer who loves blending the logic of code with the creativity of design. I focus on building interfaces that are both visually appealing and functionally seamless, ensuring every project feels polished from both a technical and aesthetic standpoint.
                             </p>
                         </div>
 

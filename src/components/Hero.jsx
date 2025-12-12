@@ -121,8 +121,8 @@ const Hero = () => {
                     </div>
 
                     <motion.a
-                        href="/AnuragKumar_Resume.txt"
-                        download="AnuragKumar_Resume.txt"
+                        href="/ak-intern.pdf"
+                        download="ak-intern.pdf"
                         className="mt-12 inline-block text-gray-900 font-bold text-lg underline decoration-2 underline-offset-4 decoration-primary cursor-pointer hover:text-primary transition-colors"
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
