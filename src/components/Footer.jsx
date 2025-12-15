@@ -6,7 +6,7 @@ const Footer = () => {
             <div className="flex flex-col gap-4">
                 <p className="text-xl font-medium">
                     Open for new opportunities —{' '}
-                    <a href="/ak-intern.pdf" download="ak-intern.pdf" className="underline decoration-primary decoration-2 underline-offset-4 hover:text-primary transition-colors">
+                    <a href="/anurag-react.pdf" download="anurag-react.pdf" className="underline decoration-primary decoration-2 underline-offset-4 hover:text-primary transition-colors">
                         Download my resume
                     </a>
                 </p>

@@ -64,7 +64,7 @@ const Contact = ({ onClose }) => {
                                     anuragp1399@gmail.com
                                 </a>
                                 <p className="text-xl md:text-2xl font-bold text-gray-900">
-                                    (+91) 7067637300
+                                    (+91) 7748989395
                                 </p>
                             </div>
                         </div>

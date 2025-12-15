@@ -28,7 +28,7 @@ const AboutMe = () => {
                                 I design and develop websites that are both <span className="underline decoration-gray-300 decoration-4 underline-offset-4">elegant</span>, <span className="underline decoration-gray-300 decoration-4 underline-offset-4">intuitive</span>, and <span className="underline decoration-gray-300 decoration-4 underline-offset-4">accessible</span>.
                             </h3>
                             <p className="text-lg text-gray-700 leading-relaxed font-normal max-w-xl">
-                                I’m a frontend developer who loves blending the logic of code with the creativity of design. I focus on building interfaces that are both visually appealing and functionally seamless, ensuring every project feels polished from both a technical and aesthetic standpoint.
+                                With <em>3+ years of experience</em> as a Frontend Developer, I specialize in blending the logic of code with the creativity of design. I focus on building scalable interfaces that are both visually appealing and functionally seamless, ensuring every project feels polished from both a technical and aesthetic standpoint.
                             </p>
                         </div>
 
@@ -91,8 +91,8 @@ const AboutMe = () => {
                         {/* akshdikahsdkhabsdasd */}
                     </div>
                 </motion.div>
-            </div>
-        </section>
+            </div >
+        </section >
     );
 };
 
